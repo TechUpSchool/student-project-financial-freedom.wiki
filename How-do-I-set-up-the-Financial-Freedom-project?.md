@@ -1,0 +1,1 @@
+The instructions are in the README.md file in the financial freedom repository
