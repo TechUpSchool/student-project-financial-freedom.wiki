@@ -26,3 +26,6 @@ Each time one of your team members finishes a task they will assign you as a rev
 - Approve the code if you are happy with it's quality
 
 You only need to ask certain members to review your code. If one of your team members is only a frontend developer do not tag them to review backend code
+
+# Pair programming
+If you would like to pair code on a ticket with another developer you are more than welcome to do so. Message the developer in Slack to discuss this
