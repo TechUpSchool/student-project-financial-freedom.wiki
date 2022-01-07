@@ -1,1 +1,1 @@
-Welcome to the student-project-financial-freedom wiki!
+In this Wiki you will find information and help for this project
