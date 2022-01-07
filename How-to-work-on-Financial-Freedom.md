@@ -10,7 +10,7 @@ If you have capacity to pick up a new ticket, go to the Project Board and do the
 - Choose a ticket and assign it to yourself
 - Read through the corresponding issue for more details on the task
 - Write the code on a new branch (using the steps in the Git workflow above)
-- Once completed, make a Pull request and assign your mentor and all team members for review
+- Once completed, make a Pull request and assign your mentor and all team members for review. Also link the Issue that relates to the work you have just completed
 - Wait for your ticket to be reviewed, make changes if necessary
 - Once approved, merge to `main`.
 
